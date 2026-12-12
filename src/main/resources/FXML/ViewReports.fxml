@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.GridPane?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" alignment="TOP_CENTER" prefWidth="1000" spacing="16" fx:controller="controller.ViewReportsController" styleClass="page">
+  <padding>
+    <Insets top="24" right="24" bottom="24" left="24"/>
+  </padding>
+  <children>
+    <Label text="View Reports" wrapText="true" minHeight="-Infinity" alignment="CENTER" textAlignment="CENTER" maxWidth="Infinity" styleClass="page-title">
+      </Label>
+    <Label fx:id="statesLabel" alignment="CENTER" wrapText="true" text="All Fine." minHeight="-Infinity" textAlignment="CENTER" maxWidth="Infinity" styleClass="state-message,success-text">
+      </Label>
+    <VBox spacing="10.0" fillWidth="true" maxWidth="900.0">
+      <children>
+        <Label fx:id="totalStudentsLabel" wrapText="true" text="Total Students: 0" minHeight="-Infinity" styleClass="metric,strong-label" maxWidth="Infinity">
+          </Label>
+        <GridPane hgap="12" vgap="12" styleClass="report-grid" maxWidth="Infinity">
+          <Label fx:id="highestGradeLabel" wrapText="true" text="Highest Grade: 0" minHeight="-Infinity" styleClass="strong-label,success-text,metric" maxWidth="Infinity" minWidth="0" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                  </Label>
+          <Label fx:id="lowestGradeLabel" wrapText="true" text="Lowest Grade: 0" minHeight="-Infinity" styleClass="strong-label,error-text,metric" maxWidth="Infinity" minWidth="0" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                  </Label>
+          <Label fx:id="averageGradeLabel" wrapText="true" text="Average Grade: 0" minHeight="-Infinity" styleClass="strong-label,accent-text,metric" maxWidth="Infinity" minWidth="0" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                  </Label>
+          <Label fx:id="passRateLabel" wrapText="true" text="Pass Rate: 0%" minHeight="-Infinity" styleClass="strong-label,success-text,metric" maxWidth="Infinity" minWidth="0" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                  </Label>
+          <Label fx:id="failRateLabel" wrapText="true" text="Fail Rate: 0%" minHeight="-Infinity" styleClass="strong-label,error-text,metric" maxWidth="Infinity" minWidth="0" GridPane.columnIndex="0" GridPane.rowIndex="2">
+                  </Label>
+        </GridPane>
+      </children>
+    </VBox>
+    <Button fx:id="backButton" mnemonicParsing="false" onAction="#goBack" prefHeight="44" prefWidth="120.0" text="Back" minHeight="-Infinity" wrapText="true" textAlignment="CENTER" styleClass="secondary-button">
+      </Button>
+  </children>
+</VBox>

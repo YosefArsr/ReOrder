@@ -1,0 +1,18 @@
+.root, .dialog-pane {
+    app-background: #f5f6f8;
+    app-surface: #ffffff;
+    app-field: #ffffff;
+    app-alt: #f1f4f8;
+    app-border: #c7cdd7;
+    app-header-color: #e8edf4;
+    app-text: #2b2d42;
+    app-muted: #535e6f;
+    app-accent: #2868b5;
+    app-link: #245eaa;
+    app-success: #146b56;
+    app-error: #b42335;
+    app-danger: #b42335;
+    app-secondary: #596574;
+    app-focus: #245eaa;
+    app-selection: #d8e7fa;
+}

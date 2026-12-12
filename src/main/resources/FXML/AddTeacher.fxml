@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.PasswordField?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" alignment="TOP_CENTER" prefWidth="600" spacing="16" fillWidth="true" fx:controller="controller.AddTeacherController" styleClass="page,form-card">
+  <padding>
+    <Insets top="24" right="24" bottom="24" left="24"/>
+  </padding>
+  <children>
+    <Label text="Register New Teacher" wrapText="true" minHeight="-Infinity" alignment="CENTER" textAlignment="CENTER" maxWidth="Infinity" styleClass="page-title">
+      </Label>
+    <Label fx:id="statesLabel" alignment="CENTER" text="All Fine." wrapText="true" minHeight="-Infinity" textAlignment="CENTER" maxWidth="Infinity" styleClass="state-message,success-text">
+      </Label>
+    <GridPane hgap="0" vgap="9" maxWidth="Infinity" alignment="CENTER">
+      <columnConstraints>
+        <ColumnConstraints hgrow="ALWAYS" minWidth="0"/>
+      </columnConstraints>
+      <children>
+        <Label text="Username:" wrapText="true" minHeight="-Infinity" GridPane.rowIndex="0" GridPane.columnIndex="0" styleClass="strong-label" maxWidth="Infinity" minWidth="0">
+          </Label>
+        <TextField fx:id="newTeacherUserField" prefHeight="44" prefWidth="260.0" promptText="ex. Mohamed" GridPane.rowIndex="1" GridPane.columnIndex="0" maxWidth="Infinity" minWidth="0" minHeight="-Infinity">
+          </TextField>
+        <Label text="Password:" wrapText="true" minHeight="-Infinity" GridPane.rowIndex="2" GridPane.columnIndex="0" styleClass="strong-label" maxWidth="Infinity" minWidth="0">
+          </Label>
+        <PasswordField fx:id="newTeacherPasswordField" prefHeight="44" prefWidth="260.0" promptText="ex. pass789" GridPane.rowIndex="3" GridPane.columnIndex="0" maxWidth="Infinity" minWidth="0" minHeight="-Infinity">
+          </PasswordField>
+      </children>
+    </GridPane>
+    <HBox alignment="CENTER" spacing="20">
+      <children>
+        <Button fx:id="registerButton" mnemonicParsing="false" onAction="#handleRegisterTeacher" prefHeight="44" prefWidth="120.0" text="Register" minHeight="-Infinity" wrapText="true" textAlignment="CENTER" styleClass="primary-button">
+          </Button>
+        <Button fx:id="backButton" mnemonicParsing="false" onAction="#goBack" prefHeight="44" prefWidth="120.0" text="Back" minHeight="-Infinity" wrapText="true" textAlignment="CENTER" styleClass="secondary-button">
+          </Button>
+      </children>
+    </HBox>
+  </children>
+</VBox>

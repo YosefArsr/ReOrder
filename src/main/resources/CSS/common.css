@@ -1,0 +1,92 @@
+/* Shared layout and semantic colors. Theme files supply the palette. */
+.root, .dialog-pane {
+    -fx-font-family: "System";
+    -fx-font-size: 16px;
+    -fx-background: app-background;
+    -fx-background-color: app-background;
+    -fx-base: app-surface;
+    -fx-control-inner-background: app-field;
+    -fx-control-inner-background-alt: app-alt;
+    -fx-text-base-color: app-text;
+    -fx-text-background-color: app-text;
+    -fx-text-inner-color: app-text;
+    -fx-accent: app-accent;
+    -fx-focus-color: app-focus;
+    -fx-faint-focus-color: transparent;
+    -fx-selection-bar-text: white;
+}
+.app-shell, .page-scroll, .page-scroll > .viewport, .page-holder {
+    -fx-background-color: app-background;
+}
+.page-scroll { -fx-padding: 0; -fx-background-insets: 0; }
+.app-header {
+    -fx-background-color: app-surface;
+    -fx-border-color: transparent transparent app-border transparent;
+    -fx-padding: 10 24 10 24;
+    -fx-spacing: 12;
+}
+.brand { -fx-font-size: 20px; -fx-font-weight: bold; }
+.label { -fx-text-fill: app-text; }
+.page-title { -fx-font-size: 30px; -fx-font-weight: bold; }
+.strong-label { -fx-font-size: 17px; -fx-font-weight: bold; }
+.state-message { -fx-font-size: 15px; }
+.muted-text { -fx-text-fill: app-muted; }
+.success-text { -fx-text-fill: app-success; }
+.error-text { -fx-text-fill: app-error; }
+.accent-text { -fx-text-fill: app-link; }
+.form-card, .panel, .metric {
+    -fx-background-color: app-surface;
+    -fx-background-radius: 8;
+    -fx-border-color: app-border;
+    -fx-border-radius: 8;
+}
+.panel { -fx-padding: 18; }
+.page.panel { -fx-padding: 24; }
+.metric { -fx-padding: 20; -fx-min-height: 100; -fx-alignment: CENTER_LEFT; -fx-font-size: 20px; }
+.button {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-cursor: hand;
+    -fx-padding: 8 14;
+}
+.primary-button, .secondary-button, .danger-button { -fx-text-fill: white; }
+.primary-button { -fx-background-color: app-accent; }
+.secondary-button { -fx-background-color: app-secondary; }
+.danger-button { -fx-background-color: app-danger; }
+.primary-button:hover, .secondary-button:hover, .danger-button:hover { -fx-opacity: 0.88; }
+.button:focused { -fx-border-color: app-focus; -fx-border-radius: 6; -fx-border-width: 2; -fx-border-insets: -2; }
+.text-field, .combo-box, .text-area, .table-view {
+    -fx-font-size: 16px;
+    -fx-background-color: app-field;
+    -fx-background-radius: 6;
+    -fx-border-color: app-border;
+    -fx-border-radius: 6;
+}
+.text-input { -fx-text-fill: app-text; -fx-prompt-text-fill: app-muted; -fx-highlight-fill: app-accent; -fx-highlight-text-fill: white; }
+.text-area .content { -fx-background-color: app-field; }
+.text-field:focused, .combo-box:focused, .text-area:focused, .table-view:focused { -fx-border-color: app-focus; }
+.combo-box .list-cell { -fx-text-fill: app-text; }
+.combo-box-popup .list-view { -fx-background-color: app-surface; -fx-border-color: app-border; }
+.combo-box-popup .list-cell { -fx-background-color: app-field; }
+.combo-box-popup .list-cell:filled:hover, .combo-box-popup .list-cell:filled:selected { -fx-background-color: app-accent; -fx-text-fill: white; }
+.table-view { -fx-padding: 1; -fx-cell-size: 36px; -fx-table-cell-border-color: app-border; }
+.table-view .column-header-background, .table-view .column-header, .table-view .filler { -fx-background-color: app-header-color; }
+.table-view .column-header { -fx-size: 38px; }
+.table-view .column-header .label { -fx-text-fill: app-text; -fx-font-size: 14px; -fx-wrap-text: true; }
+.table-row-cell { -fx-background-color: app-field; -fx-cell-size: 38px; }
+.table-row-cell:odd { -fx-background-color: app-alt; }
+.table-cell { -fx-text-fill: app-text; -fx-font-size: 15px; }
+.table-cell.success-text { -fx-text-fill: app-success; -fx-font-weight: bold; }
+.table-cell.error-text { -fx-text-fill: app-error; -fx-font-weight: bold; }
+.table-row-cell:filled:selected { -fx-background-color: app-selection; }
+.table-row-cell:filled:selected .table-cell { -fx-text-fill: app-text; }
+.table-row-cell:filled:selected .table-cell.success-text { -fx-text-fill: app-success; }
+.table-row-cell:filled:selected .table-cell.error-text { -fx-text-fill: app-error; }
+.dialog-pane { -fx-background-color: app-surface; }
+.dialog-pane .header-panel { -fx-background-color: app-header-color; }
+.dialog-pane .content { -fx-text-fill: app-text; }
+/* Modest typography increase on wider windows, never scale the scene. */
+.spacious .page-title { -fx-font-size: 34px; }
+.spacious .strong-label { -fx-font-size: 19px; }
+.spacious .metric { -fx-font-size: 22px; }
