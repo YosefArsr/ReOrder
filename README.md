@@ -198,8 +198,6 @@ Requirements: JDK 21 or a compatible newer JDK, Apache Maven, a graphical deskto
 Open the folder containing `pom.xml` in VS Code (the [Extension Pack for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack) is useful), then run:
 
 ```powershell
-java -version
-mvn -version
 mvn clean javafx:run
 ```
 
