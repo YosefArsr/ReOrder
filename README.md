@@ -146,20 +146,24 @@ Teacher password rotation requires administrator approval because of the inherit
 ReOrder/
 ├── pom.xml                         Maven build and JavaFX dependencies
 ├── README.md                       Project overview and comparison
+├── Data/                           Ready-to-use demonstration dataset
+│   ├── users.txt                   Demo user accounts
+│   ├── students.txt                Encrypted student records
+│   └── activity.txt                Encrypted activity logs
 ├── docs/
 │   └── screenshots/               Original and current interface screenshots
 ├── src/main/
 │   ├── java/
-│   │   ├── Launcher.java           Entry point
-│   │   ├── Main.java               JavaFX lifecycle
-│   │   ├── controller/             Views, navigation and selection
-│   │   ├── handlers/               Persistence, encryption and accounts
-│   │   ├── model/                  StudentModel and TeacherModel
+│   │   ├── Launcher.java           Application entry point
+│   │   ├── Main.java               JavaFX application lifecycle
+│   │   ├── controller/             UI interactions, navigation and selection
+│   │   ├── handlers/               Persistence, encryption and account management
+│   │   ├── model/                  Plain data models (StudentModel and TeacherModel)
 │   │   └── exceptions/             Input-validation exception
 │   └── resources/
 │       ├── CSS/                    Common, light and dark styles
 │       └── FXML/                   Nine view definitions
-└── tests/                          Standalone regression harnesses
+└── tests/                          Standalone regression test harnesses
 ```
 
 The design follows an MVC-style separation of responsibilities. FXML and CSS describe the view; controllers handle interactions; models represent data; handlers manage persistence, cryptography and session/account operations. The architecture is not a formal MVC framework.
